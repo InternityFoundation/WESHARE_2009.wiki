@@ -1,5 +1,6 @@
 # MEDI-SHARE 
-## Intuitive platform for Crowdsourcing and sharing of medicine
+## Intuitive platform for Crowdsourcing and sharing of medicine 
+## By Team - WeShare
 
 **Introduction :**
 
@@ -48,7 +49,9 @@ There are certain antibiotics which needs to be taken as complete dosage. It won
 **BASIC APP DESIGN :**
 
 The App will have two login option : 
+
 **1. Normal users** - It will contain all the above-mentioned features.
+![](dfghj)
 **2. Pharma Users** - It will contain all the above-mentioned features along with another tab where they will get the uploaded prescriptions from different users. They will have to upload their digital signature and verify the prescription. 
 
 Inside the app the user will have a dashboard where he/she can find all the details of the medicines uploaded (1. Number of dosages remaining, 2. Its expiry date, 3. Reminder option) 
