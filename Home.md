@@ -29,7 +29,7 @@ The dashboard will contain all the information about their medications to provid
 The user can easily select the medicine they will like to share for half of the price by the details prompted by our app.
 There will be another option where people can select to share the medicines free of cost. 
 
-**3. Effortless Searching **
+**3. Effortless Searching**
 Currently we will be using normal database available with us. After this Hackathon we will try to generate dedicated API for Medicine Searching.
 With our API’s available it will help the users to select the medicine from search prediction even if they enter the incorrect spelling .
 
@@ -51,10 +51,14 @@ There are certain antibiotics which needs to be taken as complete dosage. It won
 The App will have two login option : 
 
 **1. Normal users** - It will contain all the above-mentioned features.
-![](dfghj)
+
+
 **2. Pharma Users** - It will contain all the above-mentioned features along with another tab where they will get the uploaded prescriptions from different users. They will have to upload their digital signature and verify the prescription. 
 
-Inside the app the user will have a dashboard where he/she can find all the details of the medicines uploaded (1. Number of dosages remaining, 2. Its expiry date, 3. Reminder option) 
+Inside the app the user will have a dashboard where he/she can find all the details of the medicines uploaded.
+ * Number of dosages remaining
+ * Its expiry date 
+ * Reminder option 
 
 The user can define the radius for searching of medicine in the locality under the setting option.
 
