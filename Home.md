@@ -33,19 +33,19 @@ Currently we will be using normal database available with us. After this Hackath
 With our API’s available it will help the users to select the medicine from search prediction even if they enter the incorrect spelling .
 
 
-5. Proper Verification
+**4. Proper Verification**
 To prevent any kind of illegal distribution of drugs ,the users would need to upload the prescription of the medicine they want which would be verified by registered pharmacists. If prescription is not present then the users can prompt a request to the pharmacists(Except Schedule H Drugs and Narcotics : Prescription is compulsory for them) .
 
 
-6. 	Intuitive UI for payment and location sharing
+**5. Intuitive UI for payment and location sharing**
 After the Verification of the prescription, the user would be redirected to the UPI payment gateway, after which the location of the Medicine Host would be discovered. In built Maps API would help the user to conveniently reach the location. 
 
 
-7. 	Completion of dosage
+**6. Completion of dosage**
 There are certain antibiotics which needs to be taken as complete dosage. It wont be effective by taking one or two tablets. So our app will help the user to find the complete dosage by linking from more than one seller. (As it is possible that one seller may not be having the required amount of dosage). This will help the person to gather the total medication from their local neighbourhood only.
 
 
-BASIC APP DESIGN :
+**BASIC APP DESIGN :**
 
 The App will have two login option : 
 1. Normal users
