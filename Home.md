@@ -1,6 +1,8 @@
-**# MEDI-SHARE **
+# MEDI-SHARE 
+## Intuitive platform for Crowdsourcing and sharing of medicine
 
-Introduction :
+**Introduction :**
+
 During this time of lockdown through out the country, even if medicine stores are kept open still people are not able to reach till medicine stores due to several restriction.
  Our idea is to provide a platform where people can procure their important medication ( like pills for Asthma Patients, thyroid Medicine etc which can get injurious if medication dosage is skipped) from their local neighbourhood without loosing their quarantine. 
 This will solve another bigger problem of reducing medical wastage in our homes. Many a times it has been found that we buy medicines more than the required dosage from the stores(we buy the whole strip of 20 tablets while we only require a dosage of 15) and it gets wasted after getting expired.  So people can choose to share this extra medicines with the needy and get money in exchange. 
@@ -13,7 +15,8 @@ This feature rich app will stand helpful not only during this time of the pandem
 
 Details of the Idea: 
 
-1.	Dashboard to keep in track of all the medication
+**1.Dashboard to keep in track of all the medication**
+
 Users can instantly add all the medicines available with them by using the QR/BAR Code available on the medicine or merely entering the name. They can mention the number of dosages prescribed by their doctors for the mobile app to prompt the user for taking necessary medication regularly.
 The dashboard will contain all the information about their medications to provide a quick information to the users. The app will automatically detect the necessary medicines which the intended user can generously share after their medication dosage is properly completed.	
 	Features will be:
@@ -21,16 +24,16 @@ The dashboard will contain all the information about their medications to provid
 2.	Reminder notification for taking medicine 
 3.	Showing extra available medicines to share
 
-2.	Easy Sharing of medicine
+**2.Easy Sharing of medicine**
 The user can easily select the medicine they will like to share for half of the price by the details prompted by our app.
 There will be another option where people can select to share the medicines free of cost. 
 
-3. 	Effortless Searching 
+**3. Effortless Searching **
 Currently we will be using normal database available with us. After this Hackathon we will try to generate dedicated API for Medicine Searching.
 With our API’s available it will help the users to select the medicine from search prediction even if they enter the incorrect spelling .
 
 
-5. 	Proper Verification
+5. Proper Verification
 To prevent any kind of illegal distribution of drugs ,the users would need to upload the prescription of the medicine they want which would be verified by registered pharmacists. If prescription is not present then the users can prompt a request to the pharmacists(Except Schedule H Drugs and Narcotics : Prescription is compulsory for them) .
 
 
