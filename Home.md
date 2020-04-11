@@ -67,9 +67,7 @@ Under the purchased dashboard the user will be able to see :
 3.	Expiry date of the medicines
 
 
-
-
-Revenue system
+**Revenue system**
 
 This App is created for lending a hand to the economically weaker section of our society, aiming to provide them medicines at a much cheaper rate than normal medicine store. 
 Presently we have decided people buying medicine would only need to pay 50%  of the price of the original medicine(40% to the seller , 10% to the pharmacist). If the seller is sharing the medicine for free of cost then the user can purchase it by providing the minimal fee of the Pharmacist (10 % of the medicine price). 
