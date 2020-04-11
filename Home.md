@@ -1,6 +1,6 @@
 # MEDI-SHARE 
 ## Intuitive platform for Crowdsourcing and sharing of medicine 
-## By Team - WeShare
+## By Team - We_Share
 
 **Introduction :**
 
