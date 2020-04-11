@@ -1,6 +1,4 @@
-# **MEDI-SHARE **
-# **intuitive platform for Crowdsourcing and sharing of medicine**
- - **### By team WE_SHARE**
+**# MEDI-SHARE **
 
 Introduction :
 During this time of lockdown through out the country, even if medicine stores are kept open still people are not able to reach till medicine stores due to several restriction.
